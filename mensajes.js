@@ -9,7 +9,7 @@ var PERSONAL={
   recuerdoSecreto:""
 };
 /* Fotos reales de María (solo vestida, ya revisadas). Ej: ["maria-1.jpg","maria-2.jpg"]. Archivos dentro de /fotos. */
-var FOTOS_MARIA=[];
+var FOTOS_MARIA=["maria-1.jpg","maria-2.jpg","maria-3.jpg","maria-4.jpg"];
 /* ================================================================================================ */
 function nina(){return PERSONAL.nombreNina||"tu pequeña";}
 function _n(s){return s.split("{N}").join(nina());}
