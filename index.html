@@ -167,8 +167,14 @@ button{font-family:'Lora',serif;cursor:pointer}
 
 .etiq{text-align:center;color:var(--oro);font-size:12.5px;font-style:italic;margin-top:8px;opacity:.9}
 .etiq.nada{display:none}
-.avatarM{width:112px;height:112px;border-radius:50%;object-fit:cover;border:3px solid rgba(232,196,122,.7);box-shadow:0 0 28px rgba(255,122,168,.5);margin-bottom:6px}
+.avatarM{width:210px;height:280px;border-radius:28px;object-fit:cover;object-position:center 18%;border:3px solid rgba(232,196,122,.75);box-shadow:0 8px 32px rgba(255,122,168,.5);margin-bottom:10px}
 .aviso-ilu{font-size:13px;color:var(--suave);font-style:italic;text-align:center;margin:-8px 0 14px}
+.bloque-logrado{margin:6px 0 22px}
+.bloque-logrado h3{text-align:center;font-size:clamp(28px,8.5vw,42px);color:var(--rosa);text-shadow:0 0 14px rgba(255,122,168,.35);line-height:1.15;margin:8px 0 4px}
+.figSuen{margin:16px 0 0}
+.figSuen img{width:100%;border-radius:18px;border:2px solid rgba(232,196,122,.6);box-shadow:0 10px 34px rgba(0,0,0,.5);display:block;aspect-ratio:3/2;object-fit:cover;object-position:center}
+.figSuen .frase{font-family:'Great Vibes',cursive;font-size:clamp(26px,8vw,36px);color:var(--rosa);text-align:center;margin-top:10px;line-height:1.15}
+.sep-ilu{text-align:center;color:var(--oro);font-style:italic;margin:26px 0 4px;font-size:15px}
 </style>
 </head>
 <body>
@@ -177,7 +183,7 @@ button{font-family:'Lora',serif;cursor:pointer}
 <!-- PORTADA -->
 <section class="pantalla activa" id="portada">
   <div class="marco centro">
-    <img class="avatarM oculto" id="avatarM" alt="María">
+    <img class="avatarM" id="avatarM" src="fotos/maria-portada.jpg" alt="María">
     <div class="sobre">💌</div>
     <h1 class="script">Para mi niña,<br>María 💜</h1>
     <p>Alguien que te quiere mucho te dejó esto…</p>
@@ -193,6 +199,7 @@ button{font-family:'Lora',serif;cursor:pointer}
     <div class="progreso"><span id="progTxt">Has descubierto 0 ✨</span><div class="barra"><i id="progBar"></i></div></div>
     <div class="aviso-noche" data-ir="noche">🌙 ¿No puedes dormir, mi niña? Toca aquí, te acompaño con unas palabras.</div>
     <div class="grid">
+      <button class="op ancho" data-ir="recuerdos"><span class="ic">💗</span>Recuerdos<small>Lo que guardo de ti</small></button>
       <button class="op hoy ancho" data-ir="hoy"><span class="ic">💌</span>Tu mensaje de hoy<small>Cada día uno distinto, solo para ti</small></button>
       <button class="op noche ancho" data-ir="noche"><span class="ic">🌙</span>Abre si no puedes dormir<small>Para tus noches largas</small></button>
       <button class="op" data-ir="carta"><span class="ic">💌</span>Una carta para ti</button>
@@ -201,7 +208,6 @@ button{font-family:'Lora',serif;cursor:pointer}
       <button class="op" data-ir="cancion"><span class="ic">🎵</span>Nuestra canción</button>
       <button class="op" data-ir="sobres"><span class="ic">✉️</span>Abre si…</button>
       <button class="op" data-ir="preguntas"><span class="ic">❓</span>Preguntas para ti</button>
-      <button class="op ancho" data-ir="recuerdos"><span class="ic">💗</span>Recuerdos<small>Lo que guardo de ti</small></button>
       <button class="op secreto ancho bloq" id="opSecreto" data-ir="secreto"><span class="ic" id="icSecreto">🔒</span>Un secreto<small id="smSecreto">Se abre cuando lo descubras todo</small></button>
     </div>
     <button class="corazonito" id="corazonito" aria-label="secretito">💜</button>
@@ -237,7 +243,24 @@ button{font-family:'Lora',serif;cursor:pointer}
   <div class="marco">
     <button class="volver" data-ir="menu">← Volver al menú</button>
     <h2 class="titulo script">Así nos soñé</h2>
-    <p class="sub">Dibujos de lo que imaginé para nosotros. No son fotos: son ilustraciones, sueños pintados.</p>
+    <p class="sub">Lo que imaginé para nosotros, aunque nunca nos hayamos visto.</p>
+    <div class="bloque-logrado">
+      <h3 class="script">Lo que habríamos logrado si nos hubiéramos conocido antes</h3>
+      <p class="sub">Así te imaginé a mi lado. No son recuerdos de algo que nos haya pasado: son el sueño de lo que podríamos haber sido.</p>
+      <figure class="figSuen">
+        <img src="fotos/11-beso-playa.jpg" alt="Así nos soñé: un beso en la playa al atardecer">
+        <div class="etiq">Así nos soñé</div>
+        <div class="frase">Un beso en la playa</div>
+        <div class="det">Al atardecer, tú y yo, sin prisa.</div>
+      </figure>
+      <figure class="figSuen">
+        <img src="fotos/12-cena.jpg" alt="Así nos soñé: una cena romántica con rosas">
+        <div class="etiq">Así nos soñé</div>
+        <div class="frase">Una cena para los dos</div>
+        <div class="det">Rosas rojas, una vela y tú a mi lado.</div>
+      </figure>
+    </div>
+    <p class="sep-ilu">Y también te soñé en ilustraciones, sin caras, como un cuento.</p>
     <div class="slide" id="slide"><img id="slideImg" alt="Ilustración: así nos soñé"><div class="etiq" id="slideEtiq">✎ Ilustración: así nos soñé</div><div class="frase" id="slideFrase"></div><div class="det" id="slideDet"></div></div>
     <div class="puntos" id="puntos"></div>
     <div class="fila"><button class="volver" id="antFoto">‹ Anterior</button><button class="btn rosa" id="sigFoto">Siguiente ❤</button></div>
@@ -373,7 +396,7 @@ button{font-family:'Lora',serif;cursor:pointer}
   /* personalización */
   (function(){var p=$('parRecuerdo');if(PERSONAL.recuerdoCarta)p.textContent=PERSONAL.recuerdoCarta;else p.remove();
     var s=$('parSecreto');if(PERSONAL.recuerdoSecreto)s.textContent=PERSONAL.recuerdoSecreto;else s.remove();
-    if(FOTOS_MARIA.length){var a=$('avatarM');a.src='fotos/'+FOTOS_MARIA[0];a.classList.remove('oculto');}})();
+    var a=$('avatarM');a.src='fotos/maria-portada.jpg';a.classList.remove('oculto');})();
 
   /* corazones de fondo */
   var fondo=$('fondo'),sim=['💜','💗','💖','🌸','💕','✨'];
@@ -387,7 +410,7 @@ button{font-family:'Lora',serif;cursor:pointer}
     var t=1+Math.random()*2;e.style.width=e.style.height=t+'px';e.style.animationDuration=(2+Math.random()*4)+'s';e.style.animationDelay=(Math.random()*4)+'s';est.appendChild(e);}
 
   /* progreso */
-  var SECC=['hoy','noche','carta','sueno','beso','cancion','sobres','preguntas','recuerdos'];var NS=SECC.length;
+  var SECC=['recuerdos','hoy','noche','carta','sueno','beso','cancion','sobres','preguntas'];var NS=SECC.length;
   var vistos={};try{vistos=JSON.parse(localStorage.getItem('maria_vistos')||'{}')}catch(e){}
   function guardar(){try{localStorage.setItem('maria_vistos',JSON.stringify(vistos))}catch(e){}}
   function actualizar(){var n=0;SECC.forEach(function(s){if(vistos[s])n++;var b=document.querySelector('.op[data-ir="'+s+'"]');if(b)b.classList.toggle('visto',!!vistos[s]);});
